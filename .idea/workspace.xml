@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9e8ccacc-0074-4c70-bc8a-ac3b566421dc" name="Changes" comment="Remove SampleTests class and related test methods for DuckDuckGo functionality">
+    <list default="true" id="9e8ccacc-0074-4c70-bc8a-ac3b566421dc" name="Changes" comment="Add Playwright test setup and initial test cases for DuckDuckGo search functionality">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -132,29 +132,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;TestNG.DuckDuckGoTitleTest.pageTitleIsGoogle.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.SampleTests.sampleTest.executor&quot;: &quot;Debug&quot;,
-    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;1&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/media/mohab/OS/Users/Mohab/IdeaProjects/SHAFT_ENGINE&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "TestNG.DuckDuckGoTitleTest.pageTitleIsGoogle.executor": "Run",
+    "TestNG.SampleTests.sampleTest.executor": "Debug",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "git.auto.fetch.suggestion.counter": "1",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/media/mohab/OS/Users/Mohab/IdeaProjects/SHAFT_ENGINE",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "ts.external.directory.path": "/home/mohab/Downloads/idea-IU-263.7307.200/plugins/javascript-plugin/jsLanguageServicesImpl/external"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/SeleniumJavaExample/src/test/java/linear/tests" />
@@ -260,7 +261,9 @@
     <MESSAGE value="Add initial implementation of DuckDuckGo page and title tests; configure project settings and update .gitignore" />
     <MESSAGE value="Add .secret-guard-allow-main file for secret management configuration" />
     <MESSAGE value="Remove SampleTests class and related test methods for DuckDuckGo functionality" />
-    <option name="LAST_COMMIT_MESSAGE" value="Remove SampleTests class and related test methods for DuckDuckGo functionality" />
+    <MESSAGE value="Add documentation for Playwright CLI commands including element attributes inspection, request mocking, storage management, and session management" />
+    <MESSAGE value="Add Playwright test setup and initial test cases for DuckDuckGo search functionality" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add Playwright test setup and initial test cases for DuckDuckGo search functionality" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
