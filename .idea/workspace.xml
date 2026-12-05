@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9e8ccacc-0074-4c70-bc8a-ac3b566421dc" name="Changes" comment="Add .secret-guard-allow-main file for secret management configuration" />
+    <list default="true" id="9e8ccacc-0074-4c70-bc8a-ac3b566421dc" name="Changes" comment="Remove SampleTests class and related test methods for DuckDuckGo functionality">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -153,12 +155,14 @@
     &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
   }
 }</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/SeleniumJavaExample/src/test/java/linear/tests" />
+      <recent name="$PROJECT_DIR$/SeleniumJavaExample" />
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
   <component name="RunManager" selected="TestNG.SampleTests.sampleTest">
-    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
-      <module name="LevelingUpRound35" />
-      <option name="filePath" />
-      <method v="2" />
-    </configuration>
     <configuration name="DuckDuckGoTitleTest.pageTitleIsGoogle" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="LevelingUpRound35" />
       <extension name="coverage">
@@ -255,13 +259,14 @@
     <MESSAGE value="Remove unused files and classes, including .gitignore, DuckDuckGo page and test classes, and project configuration files" />
     <MESSAGE value="Add initial implementation of DuckDuckGo page and title tests; configure project settings and update .gitignore" />
     <MESSAGE value="Add .secret-guard-allow-main file for secret management configuration" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add .secret-guard-allow-main file for secret management configuration" />
+    <MESSAGE value="Remove SampleTests class and related test methods for DuckDuckGo functionality" />
+    <option name="LAST_COMMIT_MESSAGE" value="Remove SampleTests class and related test methods for DuckDuckGo functionality" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/test/java/linear/tests/SampleTests.java</url>
+          <url>file://$PROJECT_DIR$/SeleniumJavaExample/src/test/java/linear/tests/SampleTests.java</url>
           <line>27</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
